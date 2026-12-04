@@ -19,6 +19,7 @@ const serviceLinks = [
 const companyLinks = [
   { label: "About Us", href: "/about-us" },
   { label: "Our Team", href: "/team" },
+  { label: "Employment", href: "/employment" },
   { label: "Case Studies", href: "/cases" },
   { label: "Blog", href: "/blog" },
   { label: "Free Resources", href: "/free-resources" },
@@ -121,22 +122,22 @@ export function Footer() {
               </li>
               <li>
                 <a
-                  href="tel:+19035171148"
+                  href="tel:+19038691201"
                   className="flex items-center gap-2 text-gray-400 hover:text-[#E8621A] transition-colors"
                   style={{ fontSize: "14px" }}
                 >
                   <Phone className="w-4 h-4 shrink-0 text-[#E8621A]" />
-                  (903) 517-1148
+                  (903) 869-1201
                 </a>
               </li>
               <li>
                 <a
-                  href="mailto:mmartinez@1stresponseoccupational.com"
+                  href="mailto:jeremy.layton@1stresponseoccupational.com"
                   className="flex items-center gap-2 text-gray-400 hover:text-[#E8621A] transition-colors"
                   style={{ fontSize: "14px" }}
                 >
                   <Mail className="w-4 h-4 shrink-0 text-[#E8621A]" />
-                  mmartinez@1stresponseoccupational.com
+                  jeremy.layton@1stresponseoccupational.com
                 </a>
               </li>
               <li className="flex flex-col gap-1 text-gray-400" style={{ fontSize: "14px" }}>
