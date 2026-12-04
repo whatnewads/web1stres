@@ -145,8 +145,15 @@ export function NavBar() {
               (903) 869-1201
             </a>
             <Link
+              href="/employment"
+              className="inline-flex items-center whitespace-nowrap px-5 py-2.5 bg-white border border-border text-[#0A1628] rounded-lg hover:bg-[#F5F6F8] transition-colors"
+              style={{ fontSize: "14px", fontWeight: 600 }}
+            >
+              Apply Here!
+            </Link>
+            <Link
               href="/schedule-consult"
-              className="inline-flex items-center px-5 py-2.5 bg-[#E8621A] text-white rounded-lg hover:bg-[#d4571a] transition-colors"
+              className="inline-flex items-center whitespace-nowrap px-5 py-2.5 bg-[#E8621A] text-white rounded-lg hover:bg-[#d4571a] transition-colors"
               style={{ fontSize: "14px", fontWeight: 600 }}
             >
               Schedule a Consult
@@ -167,7 +174,7 @@ export function NavBar() {
       {/* Mobile Menu */}
       {mobileOpen && (
         <div className="lg:hidden fixed inset-0 top-16 bg-white z-40 overflow-y-auto">
-          <nav className="p-4 pb-32">
+          <nav className="p-4 pb-40">
             {navItems.map((item) =>
               item.children ? (
                 <div key={item.label} className="border-b border-border">
@@ -215,10 +222,18 @@ export function NavBar() {
               )
             )}
           </nav>
-          <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-border">
+          <div className="fixed bottom-0 left-0 right-0 p-4 bg-white border-t border-border flex gap-3">
+            <Link
+              href="/employment"
+              className="flex-1 text-center py-3 bg-white border border-border text-[#0A1628] rounded-lg"
+              style={{ fontSize: "16px", fontWeight: 600 }}
+              onClick={() => setMobileOpen(false)}
+            >
+              Apply Here!
+            </Link>
             <Link
               href="/schedule-consult"
-              className="block w-full text-center py-3 bg-[#E8621A] text-white rounded-lg"
+              className="flex-1 text-center py-3 bg-[#E8621A] text-white rounded-lg"
               style={{ fontSize: "16px", fontWeight: 600 }}
               onClick={() => setMobileOpen(false)}
             >

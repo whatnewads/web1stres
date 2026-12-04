@@ -19,6 +19,7 @@ const serviceLinks = [
 const companyLinks = [
   { label: "About Us", href: "/about-us" },
   { label: "Our Team", href: "/team" },
+  { label: "Employment", href: "/employment" },
   { label: "Case Studies", href: "/cases" },
   { label: "Blog", href: "/blog" },
   { label: "Free Resources", href: "/free-resources" },
