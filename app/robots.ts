@@ -6,7 +6,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
-        disallow: ["/api/", "/thanks", "/errors/"],
+        disallow: ["/api/", "/thanks", "/errors/", "/download/"],
       },
     ],
     sitemap: "https://1stresponseoccupational.com/sitemap.xml",

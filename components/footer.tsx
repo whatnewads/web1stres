@@ -164,7 +164,7 @@ export function Footer() {
       <div className="border-t border-white/10">
         <div className="max-w-[1200px] mx-auto px-4 lg:px-6 py-4 flex flex-col md:flex-row items-center justify-between gap-3">
           <p className="text-gray-500" style={{ fontSize: "13px" }}>
-            &copy; 2025 1st Response Occupational Health. All rights reserved.
+            &copy; {new Date().getFullYear()} 1st Response Occupational Health. All rights reserved.
           </p>
           <div className="flex items-center gap-4">
             <Link
