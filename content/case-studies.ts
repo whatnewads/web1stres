@@ -23,6 +23,7 @@ export type CaseStudy = {
   listingStat: { value: string; label: string };
   stats: { value: string; label: string }[];
   challenge: string;
+  /** Each item leads with the action taken, worded as in that site’s PDF. */
   whatWeDid: { service: string; detail: string }[];
   result: string;
   rateChart?: Chart;
@@ -59,7 +60,7 @@ export const caseStudies: CaseStudy[] = [
     location: "Pueblo, Colorado",
     published: "2026-12-09",
     headline:
-      "Dust storms, heat and altitude, and a recordable injury rate 84% below the construction average.",
+      "Dust storms, heat and altitude, high winds, and a recordable injury rate 84% below the construction average.",
     listingStat: { value: "84%", label: "below industry injury rate" },
     stats: [
       { value: "84%", label: "below the construction recordable rate (0.35 vs. 2.2)" },
@@ -68,15 +69,23 @@ export const caseStudies: CaseStudy[] = [
       { value: "73%", label: "estimated return on a $415,000 program" },
     ],
     challenge:
-      "Dry, loose ground turned into dust storms. Crews of up to 500 worked hot, high-altitude days for 15 months. Every injury forced a choice: treat the worker on site, or send them and a driver off the job to a clinic.",
+      "To provide ongoing support for workers in dry, arid, high altitude desert plains. Winds reaching up to 80MPH, dust storms, intense UV of 11 or more, fungus spores in the soil, cold winters with ice and snow were all new.",
     whatWeDid: [
-      { service: "Onsite medic.", detail: "One NREMT paramedic, 6–7 days a week." },
-      { service: "Physician telemedicine.", detail: "Cases escalated by video to our medical director." },
-      { service: "Drug and alcohol testing.", detail: "430 tests, 292 of them pre-employment." },
-      { service: "Case management.", detail: "228 follow-ups done on site." },
+      {
+        service: "Emphasized respiratory protection.",
+        detail: "We worked with safety to ensure all workers had some respiratory protection in the field.",
+      },
+      {
+        service: "Emphasized hydration with electrolytes and water.",
+        detail: "Passing out electrolytes and water daily to prevent heat illness caused by dehydration.",
+      },
+      {
+        service: "Snake education.",
+        detail: "Wellness Wednesdays focused on snake identification, environmental hazards along with normal topics.",
+      },
     ],
     result:
-      "1 OSHA recordable in 575,000 worker-hours, where the industry rate predicts about 6. Workers stayed on the job: 309 of 314 encounters closed on site. Mortenson awarded 1st Response the contract for all three of these sites.",
+      "1 OSHA recordable in 575,000 worker-hours, where the industry rate predicts about 6. Workers stayed on the job: 309 of 314 encounters closed on site. We prevented the main environmental stressors on the workers with preventative actions.",
     rateChart: {
       title: "Recordable injury rate",
       caption: "Recordables per 200,000 worker-hours",
@@ -109,7 +118,7 @@ export const caseStudies: CaseStudy[] = [
       approved: false,
     },
     methodNote:
-      "Counts come from 1st Response patient charts and order records. Worker-hours and recordables were reported by the general contractor. Industry rate: Bureau of Labor Statistics, private construction, 2024. Dollar figures are estimates.",
+      "Counts come from 1st Response patient charts and order records. Worker-hours and peak workforce were estimated mathematically. Recordables were reported by the general contractor OSHA 300 log. Industry rate: Bureau of Labor Statistics, private construction, 2024. Dollar figures are estimates.",
     method: {
       serviceDates: "Nov 19, 2024 – Mar 5, 2026",
       siteFigures: [
@@ -143,7 +152,7 @@ export const caseStudies: CaseStudy[] = [
   {
     slug: "blevins",
     name: "Blevins",
-    owner: "Geronimo Power (formerly National Grid Renewables)",
+    owner: "NGR",
     generalContractor: "Mortenson",
     location: "Eddy, Texas",
     published: "2026-12-09",
@@ -157,15 +166,23 @@ export const caseStudies: CaseStudy[] = [
       { value: "62%", label: "estimated return on a $525,000 program" },
     ],
     challenge:
-      "Blevins was one of 1st Response’s first sites with two medic positions. Mortenson wanted one medic in the field with the crews and one in the clinic. The job was keeping both where the client needed them, across a 500-person build, for 19 months.",
+      "Blevins was one of 1st Response’s first sites with two full time medic positions. Mortenson wanted one medic in the field with the crews and one in the clinic. This means double stock, double vehicles, keeping both medics where the client needed them, across a 500-person build, for 19 months.",
     whatWeDid: [
-      { service: "Onsite medics.", detail: "Two NREMT positions: one in the field, one in the clinic." },
-      { service: "Physician telemedicine.", detail: "Cases escalated by video to our medical director." },
-      { service: "Drug and alcohol testing.", detail: "308 tests: 108 post-accident, 95 random." },
-      { service: "Case management.", detail: "274 follow-ups done on site." },
+      {
+        service: "Onsite medics.",
+        detail: "Two NREMT positions: one in the field, one in the clinic, switching places during noon break.",
+      },
+      {
+        service: "Physician telemedicine.",
+        detail: "Cases were escalated by video to our medical director as needed for various orders.",
+      },
+      {
+        service: "PRN help.",
+        detail: "Part time employees were hired for the increased man hours.",
+      },
     ],
     result:
-      "2 OSHA recordables in 740,000 worker-hours, where the industry rate predicts about 8. Workers stayed on the job: 369 of 375 encounters closed on site. Mortenson awarded 1st Response the contract for all three of these sites.",
+      "Maydays had a shorter than average response time. Field medic responded while the clinic medic got the treatment supplies ready. 2 OSHA recordables in 740,000 worker-hours, where the industry rate predicts about 8. Workers stayed on the job: 369 of 375 encounters closed on site.",
     rateChart: {
       title: "Recordable injury rate",
       caption: "Recordables per 200,000 worker-hours",
@@ -198,7 +215,7 @@ export const caseStudies: CaseStudy[] = [
       approved: false,
     },
     methodNote:
-      "Counts come from 1st Response patient charts and order records. Worker-hours and recordables were reported by the general contractor. Industry rate: Bureau of Labor Statistics, private construction, 2024. Dollar figures are estimates.",
+      "Counts come from 1st Response patient charts and order records. Worker-hours and peak workforce were estimated mathematically. Recordables were reported by the general contractor OSHA 300 log. Industry rate: Bureau of Labor Statistics, private construction, 2024. Dollar figures are estimates.",
     method: {
       serviceDates: "May 21, 2024 – Dec 17, 2025",
       siteRules: ["Charts logged under a different site’s location are removed."],
@@ -226,7 +243,7 @@ export const caseStudies: CaseStudy[] = [
     seo: {
       title: "Blevins Case Study: Recordable Rate 75% Below Industry | 1st Response",
       description:
-        "On a two-medic Geronimo Power solar build near Eddy, Texas, 1st Response resolved 369 of 375 first-aid encounters on site. The recordable rate came in 75% below the construction average.",
+        "On a two-medic NGR solar build near Eddy, Texas, 1st Response resolved 369 of 375 first-aid encounters on site. The recordable rate came in 75% below the construction average.",
     },
   },
 
@@ -238,7 +255,7 @@ export const caseStudies: CaseStudy[] = [
     location: "Guy, Texas",
     published: "2026-12-09",
     headline:
-      "Hail, a flooded rice paddy and a pause that nearly ended the job. 97% of work-related injuries were still treated on site.",
+      "A rice paddy solar farm — hail, bugs, and heat. 97% of work-related injuries were still treated to resolution on site.",
     listingStat: { value: "97%", label: "of work-related injuries treated on site" },
     stats: [
       { value: "143/148", label: "work-related injuries resolved on site" },
@@ -247,15 +264,19 @@ export const caseStudies: CaseStudy[] = [
       { value: "256%", label: "estimated return on a program of about $100,000" },
     ],
     challenge:
-      "1st Response arrived a month after a hailstorm, on a former rice paddy that still held water. Mosquitoes, wasps, bees and snakes came with it. A mid-year pause nearly ended the contract, and the restart brought new crews pushing to make up time.",
+      "To provide ongoing support after a giant hailstorm caused massive amounts of rework to replace solar panels, on a former rice paddy, muddy enough to sink to your knees. Mosquitoes, wasps, bees, heat and humidity were environmental concerns. Team members reported injuries later, more often.",
     whatWeDid: [
-      { service: "Onsite medic.", detail: "One NREMT paramedic, 6–7 days a week." },
-      { service: "Physician telemedicine.", detail: "Cases escalated by video to our medical director." },
-      { service: "Drug and alcohol testing.", detail: "292 tests, 157 of them pre-employment." },
-      { service: "Case management.", detail: "98 follow-ups done on site." },
+      {
+        service: "Altered protocol.",
+        detail: "A protocol was developed for cellulitis — epsom salt soaks alternating with compression therapy completely resolves cellulitis from insect bites and stings, for team members reporting injuries later.",
+      },
+      {
+        service: "Determining cause.",
+        detail: "Heat illness for workers determined to be caused by dehydration with excessive activity in a hot environment. Treated with hydration, rest, and convective cooling.",
+      },
     ],
     result:
-      "Bug bites and heat were the top work-related complaints, and crews were seen where they worked: 237 of 245 encounters closed on site. Mortenson awarded 1st Response the contract for all three of these sites.",
+      "245 team members saw the OMT. Bug bites and heat were the top work-related complaints. 237 of the 245 encounters closed on site.",
     resolvedChart: {
       title: "Encounters resolved on site",
       caption: "Share closed with a completed 1st Response visit",
@@ -288,7 +309,7 @@ export const caseStudies: CaseStudy[] = [
       approved: true,
     },
     methodNote:
-      "Counts come from 1st Response patient charts and order records. Workforce figures and site dates were approved by the general contractor’s safety department. Dollar figures are estimates and the program cost is approximate.",
+      "Counts come from 1st Response patient charts and order records. Worker-hours and peak workforce were estimated mathematically. Industry rate: Bureau of Labor Statistics, private construction, 2024. Dollar figures are estimates and the program cost is approximate.",
     method: {
       serviceDates: "Apr 15 – Dec 10, 2024 (charted encounters run Apr 15 – Nov 26, 2024)",
       omitRecordableAssumptions: true,
@@ -313,7 +334,7 @@ export const caseStudies: CaseStudy[] = [
     seo: {
       title: "Fighting Jays Case Study: 97% of Work Injuries Treated On Site | 1st Response",
       description:
-        "Through hail damage, a flooded former rice paddy and a mid-year pause, 1st Response resolved 143 of 148 work-related injuries on site at TotalEnergies’ Fighting Jays solar project.",
+        "On a former rice paddy after a hailstorm, through mud, mosquitoes and heat, 1st Response resolved 143 of 148 work-related injuries on site at TotalEnergies’ Fighting Jays solar project.",
     },
   },
 ];
