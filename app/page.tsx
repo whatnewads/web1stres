@@ -7,6 +7,7 @@ import {
   Truck, MapPin, BookOpen, FileText, HardHat, ArrowRight,
 } from "lucide-react";
 import { TrustBadge, ServiceCard, CaseStudyCard, ResourceCard, CTABanner } from "@/components/shared";
+import { caseStudies } from "@/content/case-studies";
 import { PartnerCarousel } from "@/components/partner-carousel";
 import JsonLd from "@/components/json-ld";
 import { homeSchema } from "@/lib/schema/home";
@@ -186,9 +187,15 @@ export default function HomePage() {
             Real Results for Real Companies
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <CaseStudyCard title="Rocky Mountain" industry="Solar Construction" stat="84% below industry injury rate" href="/rocky-mountain" />
-            <CaseStudyCard title="Blevins" industry="Solar Construction" stat="75% below industry injury rate" href="/blevins" />
-            <CaseStudyCard title="Fighting Jays" industry="Solar Construction" stat="256% return on investment" href="/fighting-jays" />
+            {caseStudies.map((study) => (
+              <CaseStudyCard
+                key={study.slug}
+                title={study.name}
+                industry="Solar Construction"
+                stat={`${study.listingStat.value} ${study.listingStat.label}`}
+                href={`/${study.slug}`}
+              />
+            ))}
           </div>
           <div className="text-center mt-8">
             <Link href="/cases" className="inline-flex items-center gap-2 text-[#E8621A] hover:gap-3 transition-all" style={{ fontSize: "15px", fontWeight: 600 }}>

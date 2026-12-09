@@ -1,3 +1,5 @@
+import { caseStudies, CASES_META_DESCRIPTION } from "@/content/case-studies";
+
 const org = { "@id": "https://1stresponseoccupational.com/#organization" };
 const base = "https://1stresponseoccupational.com";
 
@@ -8,19 +10,19 @@ export const casesSchema = {
       "@type": "CollectionPage",
       "name": "Client Case Studies — 1st Response Occupational Health",
       "url": `${base}/cases`,
-      "description": "Real-world results from 1st Response Occupational Health's onsite and telemedicine services for industrial clients nationwide.",
+      "description": CASES_META_DESCRIPTION,
       "publisher": org,
     },
     {
       "@type": "ItemList",
       "name": "Client Case Studies",
-      "itemListOrder": "https://schema.org/ItemListOrderDescending",
-      "numberOfItems": 3,
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Rocky Mountain", "url": `${base}/rocky-mountain` },
-        { "@type": "ListItem", "position": 2, "name": "Blevins", "url": `${base}/blevins` },
-        { "@type": "ListItem", "position": 3, "name": "Fighting Jays", "url": `${base}/fighting-jays` },
-      ],
+      "numberOfItems": caseStudies.length,
+      "itemListElement": caseStudies.map((study, i) => ({
+        "@type": "ListItem",
+        "position": i + 1,
+        "name": study.name,
+        "url": `${base}/${study.slug}`,
+      })),
     },
     {
       "@type": "BreadcrumbList",
