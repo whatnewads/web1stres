@@ -255,7 +255,7 @@ export const caseStudies: CaseStudy[] = [
     location: "Guy, Texas",
     published: "2026-12-09",
     headline:
-      "A rice paddy solar farm — hail, bugs, and heat. 97% of work-related injuries were still treated to resolution on site.",
+      "A rice paddy solar farm - hail, bugs, and heat. 97% of work-related injuries were still treated to resolution on site.",
     listingStat: { value: "97%", label: "of work-related injuries treated on site" },
     stats: [
       { value: "143/148", label: "work-related injuries resolved on site" },
@@ -268,7 +268,7 @@ export const caseStudies: CaseStudy[] = [
     whatWeDid: [
       {
         service: "Altered protocol.",
-        detail: "A protocol was developed for cellulitis — epsom salt soaks alternating with compression therapy completely resolves cellulitis from insect bites and stings, for team members reporting injuries later.",
+        detail: "A protocol was developed for cellulitis - epsom salt soaks alternating with compression therapy completely resolves cellulitis from insect bites and stings, for team members reporting injuries later.",
       },
       {
         service: "Determining cause.",
